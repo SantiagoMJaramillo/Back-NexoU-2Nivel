@@ -1,0 +1,24 @@
+<persistence xmlns="https://jakarta.ee/xml/ns/persistence" version="3.0">
+    <persistence-unit name="miUnidadPersistencia">
+        <class>org.example.model.Usuario</class>
+        <class>org.example.model.Libro</class>
+        <class>org.example.model.EquipoTecnologico</class>
+        <class>org.example.model.ReservaLibro</class>
+        <class>org.example.model.ReservaEquipo</class>
+        <class>org.example.model.Devolucion</class>
+        <class>org.example.model.TicketSoporte</class>
+
+        <properties>
+            <property name="jakarta.persistence.jdbc.driver"   value="org.postgresql.Driver"/>
+            <property name="jakarta.persistence.jdbc.url"      value="jdbc:postgresql://db.prisma.io:5432/postgres?sslmode=require"/>
+            <property name="jakarta.persistence.jdbc.user"     value="7f73894e6748963b84bae24327c9b7db37d9962a67fb68ab11294cc07a96dd83"/>
+            <property name="jakarta.persistence.jdbc.password" value="sk_f2ZuMS7OleZhv3y6HRuW1"/>
+
+            <property name="hibernate.dialect"        value="org.hibernate.dialect.PostgreSQLDialect"/>
+            <property name="hibernate.hbm2ddl.auto"   value="update"/>
+            <property name="hibernate.show_sql"        value="true"/>
+            <property name="hibernate.format_sql"      value="true"/>
+        </properties>
+    </persistence-unit>
+</persistence>
+
